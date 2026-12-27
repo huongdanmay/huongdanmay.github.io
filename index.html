@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lộ trình học Artis Q / Artis zee</title>
+<meta name="description" content="50 bài học video và PDF tiếng Việt cho máy chụp mạch Artis Q và Artis zee, xếp theo thứ tự nên học.">
+<meta property="og:title" content="Lộ trình học Artis Q / Artis zee">
+<meta property="og:description" content="50 bài học tiếng Việt, xếp theo thứ tự nên học. Bấm là xem.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a3182b'/%3E%3Cpath d='M16 28V14M16 20L8 12M16 16l8-9' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17100f);--ink:light-dark(#231516,#f6ecea);--soft:light-dark(#6d5a5a,#bda9a6);--line:light-dark(#e6dcda,#43302f);--hover:light-dark(#fbf3f1,#241918);--red:light-dark(#a3182b,#ff8a8c);--band:light-dark(#a3182b,#7a1020);--on:light-dark(#fff,#2a0509)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:960px;margin:auto;padding-inline:16px}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;overflow:hidden}
+header .w{position:relative;padding-block:28px 26px}
+header :focus-visible{outline-color:#fff}
+h1{margin:0 0 6px;font-size:clamp(30px,6vw,46px);line-height:1.08;font-weight:700;max-width:13em;text-wrap:balance}
+header p{margin:0}
+#tree{position:absolute;right:-10px;top:0;height:100%;width:330px;fill:none;stroke-linecap:round}
+#tree .a{stroke:#ffffff2e}#tree .b{stroke:#fff;stroke-dasharray:1;transition:stroke-dashoffset .6s}
+.go{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:20px;position:relative}
+#next{background:#fff;color:#8a1022;font-weight:600;text-decoration:none;border-radius:8px;padding:12px 18px;max-width:520px}
+#count{font-weight:600}
+#crowd{margin-top:14px;position:relative}#crowd b{font-weight:700}
+@media(max-width:760px){#tree{opacity:.45;width:230px;right:-70px}}
+</style>
+<header><div class="w">
+<svg id="tree" viewBox="0 0 330 260" preserveAspectRatio="xMaxYMid meet" aria-hidden="true"></svg>
+<h1>Lộ trình học Artis&nbsp;Q / Artis&nbsp;zee</h1>
+<p>Học lần lượt từ trên xuống. Bấm tên bài để mở, học xong thì bấm vòng tròn.</p>
+<div class="go"><a id="next" target="_blank" rel="noopener" href="#"></a><span id="count" role="status"></span></div>
+<p id="crowd" hidden></p>
+</div></header>
+
+<style>
+.help{border-bottom:1px solid var(--line)}
+.help .w{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:6px}
+.help a{color:var(--ink);padding:10px 0;text-decoration-color:var(--red);text-underline-offset:4px}
+.help b{color:var(--red)}
+</style>
+<nav class="help" aria-label="Hỗ trợ"><div class="w">
+<a href="tel:1800400354">Hotline Siemens: <b>1800400354</b></a>
+<a href="https://zalo.me/4419113171765584415" target="_blank" rel="noopener">Chat Zalo với CSKH Siemens</a>
+<a href="https://academy.siemens-healthineers.com/vi-vn/medical-imaging-therapy" target="_blank" rel="noopener">Xem các bài học khác</a>
+</div></nav>
+
+<style>
+.find{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.find .w{padding-block:10px;display:flex;flex-wrap:wrap;gap:8px 12px}
+#q{flex:1 1 260px;height:46px;border:2px solid var(--line);border-radius:8px;background:var(--bg);padding:0 14px}
+#q:focus{border-color:var(--red);outline:0}
+#fs{display:flex;gap:4px;overflow-x:auto;padding:2px}
+#fs button{flex:none;height:44px;padding:0 12px;border:0;border-radius:8px;background:none}
+#fs [aria-pressed=true]{background:var(--red);color:var(--on);font-weight:600}
+@media(max-width:480px){#fs{width:100%;justify-content:space-between;gap:0}#fs button{padding:0 7px;font-size:15px}}
+</style>
+<div class="find"><div class="w">
+<input id="q" type="search" placeholder="Tìm bài học, ví dụ: DSA, chụp 3D, VD12" aria-label="Tìm bài học" autocomplete="off">
+<div id="fs" role="group" aria-label="Lọc bài học"></div>
+</div></div>
+
+<style>
+main{padding-block:8px 40px}
+h2{font-size:21px;line-height:1.25;margin:30px 0 8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+h2 span{font-size:15px;font-weight:500;color:var(--soft)}
+ol{list-style:none;margin:0;padding:0}
+li{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center}
+li::before{content:"";position:absolute;left:23px;top:0;bottom:0;width:6px;background:var(--line);transition:background .3s}
+li:first-child::before{top:50%}li:last-child::before{bottom:50%}li:only-child::before{display:none}
+li.done::before{background:var(--red)}
+.t{position:relative;width:52px;height:52px;border:0;background:none;padding:0;display:grid;place-items:center}
+.t i{width:36px;height:36px;border-radius:50%;border:3px solid var(--line);background:var(--bg);display:grid;place-items:center;font:600 14px/1 "Be Vietnam Pro",sans-serif;font-variant-numeric:tabular-nums}
+.t:hover i,.now .t i,.seen .t i{border-color:var(--red)}
+.done .t i{background:var(--red);border-color:var(--red);color:var(--on);font-size:18px}
+li>a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:center;color:inherit;text-decoration:none;padding:11px 12px;border-radius:8px}
+li>a:hover{background:var(--hover)}
+li>a:hover strong{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+.now>a{background:var(--hover)}
+strong{font-weight:600;display:block}
+small{font-size:14px;color:var(--soft);display:block}
+.k{text-align:right;font-size:14px;color:var(--soft);white-space:nowrap}
+.k b{display:block;color:var(--ink);font-weight:600}
+em{font-style:normal;font-weight:600;color:var(--red)}
+.done strong{font-weight:500;color:var(--soft)}
+#none{padding:36px 0}
+#none button,#reset button{min-height:44px;border:2px solid var(--line);background:none;border-radius:8px;padding:0 16px}
+</style>
+<main class="w">
+<div id="list"></div>
+<p id="none" hidden>Không có bài nào khớp. <button id="clear">Xem tất cả bài</button></p>
+</main>
+
+<style>
+footer{background:var(--band);color:#fff;font-size:15px}
+footer .w{padding-block:24px 96px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer p{margin:0;max-width:60ch}
+#reset button{border-color:#ffffff80;margin:4px 6px 4px 0}
+#ask{position:fixed;z-index:3;left:50%;translate:-50% 0;bottom:14px;width:min(560px,calc(100% - 24px));background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px 12px 18px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;box-shadow:0 8px 28px #0005}
+#ask p{margin:0;flex:1 1 220px}
+#ask button{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:none}
+#yes{background:var(--bg)!important;color:var(--ink);font-weight:600}
+</style>
+<footer><div class="w">
+<p>Bài học nằm trên Siemens Healthineers Academy, trang này chỉ sắp xếp thứ tự và dẫn link. Phần đã học được lưu trên trình duyệt của máy bạn đang dùng, đổi máy sẽ không thấy. Trang đếm lượt truy cập và lượt mở bài, có dùng Google Analytics, không hỏi tên người học.</p>
+<div id="reset"></div>
+</div></footer>
+<div id="ask" role="status" hidden><p></p><div><button id="no">Chưa xong</button><button id="yes">Đã học xong</button></div></div>
+
+<script>
+{
+// ===== CÀI ĐẶT =====
+const GA='G-05HR5V2SW7';                      // Mã Google Analytics, dạng G-XXXXXXXXXX. Để trống là chưa theo dõi.
+const COUNTER='hoc-chup-mach-artis'; // Tên bộ đếm người học
+const SHOW_FROM=5;                  // Có từ bao nhiêu người thì mới hiện số lên trang
+// ===================
+// Mỗi dòng: [chặng, tên bài, định dạng, thời lượng, nội dung, link, ghi chú]. Đổi thứ tự dòng là đổi thứ tự học.
+const S=["Tổng quan hệ thống", "Quy trình thường quy", "Quy trình thường quy (VD11)", "Quy trình thường quy (tiếp theo)", "Can thiệp ngực bụng và mạch máu não (VD20)", "Can thiệp tim mạch (VD20)"];
+const D=[
+[0, "PEPconnect - Tìm bài hướng dẫn đúng với phiên bản của phần mềm", "PDF", "", "Cách chọn bài học khớp phiên bản phần mềm của máy", "at-pepconnect-job-aid-find-the-right-training-for-my-software-version-job-aid", ""],
+[1, "Checklist hàng ngày của hệ thống Artis", "PDF", "", "Các mục kiểm tra máy mỗi ngày", "artis-daily-checklist-job-aid", ""],
+[1, "Làm sạch và khử trùng các dòng máy trong hệ thống Artis", "PDF", "", "Vệ sinh các thành phần của máy, trừ màn hình LCD", "artis-family-cleaning-disinfecting-job-aid", ""],
+[1, "Làm sạch và khử trùng màn hình LCD", "PDF", "", "Vệ sinh màn hình LCD", "lcd-display-cleaning-disinfecting-job-aid", ""],
+[1, "VD12: Cách di chuyển hệ thống Artis", "Video", "7 phút", "Dùng cụm điều khiển để di chuyển máy", "h--th-ng-artis-vd12--c-ch-di-chuy-n-h--th-ng-artis", ""],
+[1, "Artis VD12: Màn hình cảm ứng (TSC)", "Video", "7 phút", "Chức năng cơ bản của TSC", "artis-systems-vd12-touchscreen-control-overview-video", ""],
+[1, "Artis VD12: Đăng nhập bệnh nhân", "Video", "5 phút", "Các cách đăng nhập bệnh nhân", "artis-systems-vd12-patient-registration-video", ""],
+[1, "Artis VD12: Chụp 3D", "Video", "6 phút", "Cài đặt và thực hiện chụp 3D", "artis-systems-vd12-3d-acquisition-video", ""],
+[1, "Artis VD12: Hậu xử lý trong phòng điều khiển", "Video", "6 phút", "Xem lại và hậu xử lý hình ở phòng điều khiển", "artis-systems-vd12-post-processing-control-room-video", ""],
+[1, "Artis VD12: Hậu xử lý trên màn hình cảm ứng", "Video", "3 phút", "Hậu xử lý hình 2D bằng TSC và cần điều khiển", "artis-systems-vd12-post-processing-touchscreen-control-video", ""],
+[1, "Artis VD12: Xem lại hình ảnh 2D bằng màn hình cảm ứng", "Video", "2 phút", "Xem lại hình 2D bằng TSC và cần điều khiển", "artis-systems-vd12-image-review-touchscreen-control-video", ""],
+[1, "Artis VD12: Hậu xử lý hình DSA trong phòng điều khiển", "Video", "8 phút", "Quy trình hậu xử lý DSA ở phòng điều khiển", "artis-systems-vd12-dsa-post-processing-control-room-video", ""],
+[1, "Artis VD12: Hậu xử lý hình DSA trên màn hình cảm ứng", "Video", "6 phút", "Quy trình hậu xử lý DSA bằng TSC trong phòng chụp", "artis-systems-vd12-dsa-post-processing-touchscreen-control-video", ""],
+[1, "Artis VD12: Ghi chú trong phòng điều khiển", "Video", "3 phút", "Thêm ghi chú lên hình", "artis-systems-vd12-annotations-control-room-vide", ""],
+[1, "Artis VD12: Đo đạc trong phòng điều khiển", "Video", "5 phút", "Calib hình, đo đường thẳng, đo góc", "artis-systems-vd12-measurements-control-room-video", ""],
+[1, "Artis VD12: Overlay Reference", "Video", "4 phút", "Chồng hình tham chiếu lên hình soi Live", "artis-systems-vd12-overlay-reference-video", ""],
+[1, "Artis VD12: Onscreen menu", "Video", "2 phút", "Mở Onscreen menu và chọn mục", "artis-systems-vd12-onscreen-menu-video", ""],
+[1, "Hệ thống Artis VD12: Định lượng QCA/QVA", "Video", "10 phút", "Phân tích mạch vành (QCA) và mạch máu (QVA) trong tab Quant", "artis-systems-vd12-quantification-with-artis-qca-qva-video", ""],
+[1, "Artis VD11: Hậu xử lý", "PDF", "", "Các công cụ hậu xử lý", "artis-systems-vd11-system-basic-handling-postprocessing-job-aid", ""],
+[1, "Artis VD11: An toàn", "PDF", "", "Các chức năng an toàn của hệ thống", "artis-systems-vd11-system-basic-handling-safety-job-aid", ""],
+[2, "VD11: Tải dữ liệu hình ảnh trong phòng điều khiển", "Video", "1 phút", "Tải dữ liệu hình vào 4D Viewer", "vd11-syngo-application-software-loading-image-data-control-room-video", "Video không có tiếng"],
+[2, "VD11: Chỉnh hình MPR trong phòng điều khiển", "Video", "3 phút", "Chỉnh MPR trong 4D Viewer", "syngo-application-software-vd11-manipulate-mpr-control-room-vn", ""],
+[2, "VD11: Xoay hình MPR trong phòng điều khiển", "Video", "1 phút", "Xoay MPR trong 4D Viewer", "syngo-application-software-vd11-rotate-mpr-vn", ""],
+[2, "VD11: QuickZoom", "Video", "2 phút", "QuickZoom ở phòng điều khiển", "syngo-application-software-vd11-quickzoom-vn", ""],
+[2, "VD11: Bắt đầu với 4D", "Video", "2 phút", "Giới thiệu syngo 4D Viewer trong phòng chụp", "syngo-application-software-vd11-get-started-with-4d-vn", ""],
+[2, "VD11: Menu trên màn hình", "Video", "1 phút", "Menu trên màn hình trong phòng chụp", "syngo-application-software-vd11-onscreen-menu-vn", ""],
+[2, "VD11: Menu Công cụ", "Video", "50 giây", "Menu Công cụ trong phòng chụp", "syngo-application-software-vd11-gallery-menu-vn", ""],
+[2, "VD11: Xem lại MPR trong phòng thủ thuật", "Video", "2 phút", "Xem lại MPR trong 4D Viewer", "syngo-application-software-vd11-mpr-operations-review-video", "Video không có tiếng"],
+[2, "VD11: Vận hành MPR trong phòng thủ thuật", "Video", "2 phút", "Thao tác MPR trong 4D Viewer", "syngo-application-software-vd11-mpr-operations-manipulate-video", "Video không có tiếng"],
+[2, "VD11: Tạo đối tượng - Phòng chụp", "Video", "3 phút", "Tạo đối tượng trong 4D Viewer", "syngo-application-software-vd11-create-objects-vn", ""],
+[2, "VD11: Hoạt động VRT - Phòng chụp", "Video", "2 phút", "Dùng VRT trong 4D Viewer", "syngo-application-software-vd11-vrt-operations-vn", ""],
+[2, "VD11: QuickZoom - Phòng chụp", "Video", "2 phút", "Phóng to, thu nhỏ nhanh trong phòng chụp", "syngo-application-software-vd11-quick-zoom-vn", ""],
+[2, "VD11: Tạo các đối tượng 2D", "Video", "2 phút", "Tạo đối tượng 2D ở phòng điều khiển", "syngo-application-software-vd11-create-2d-objects-vn", ""],
+[2, "VD11: Tạo các đối tượng 3D", "Video", "2 phút", "Tạo đối tượng 3D ở phòng điều khiển", "syngo-application-software-vd11-create-3d-objects-vn", ""],
+[2, "VD11: Clip mặt phẳng", "Video", "2 phút", "Dùng clip mặt phẳng trong 4D Viewer", "syngo-application-software-vd11-clip-plane-vn", ""],
+[2, "VD11: syngo 3D Roadmap trong phòng điều khiển", "Video", "2 phút", "Dùng 3D Roadmap ở phòng điều khiển", "syngo-application-software-vd11-3d-roadmap-control-room-video", "Video không có tiếng"],
+[2, "VD11: syngo 3D Roadmap trong phòng thủ thuật", "Video", "2 phút", "Dùng 3D Roadmap ở phòng thủ thuật", "syngo-application-software-vd11-3d-roadmap-exam-room-video", "Video không có tiếng"],
+[2, "VD11: Phân đoạn tâm LA (Tâm nhĩ trái)", "Video", "2 phút", "Phân đoạn tâm nhĩ trái", "syngo-application-software-vd11-la-segmentation-vn", ""],
+[2, "VD11: Vận hành 3D Wizard trong phòng thủ thuật", "Video", "2 phút", "Dùng 3D Wizard ở phòng thủ thuật", "yngo-application-software-vd11-pure-3d-wizard-exam-room-video", "Video không có tiếng"],
+[2, "VD11: Dyna4D", "Video", "3 phút", "Phần mềm syngo Dyna4D", "syngo-application-software-vd11-pure-dyna4d-vn", ""],
+[3, "Peristepping và Perivision", "Video", "10 phút", "Chuẩn bị, pha kiểm tra, pha mask, pha có thuốc", "artis-systems-peristepping-and-perivision-video", ""],
+[3, "Kỹ thuật chồng hình stent trên 3D", "Video", "2 phút", "Chồng hình stent lên 3D", "artis-family-registration-stent-3d-video", ""],
+[4, "VD20: Quy trình thực hiện syngo EVAR Guidance", "Video", "11 phút", "Các bước chạy syngo EVAR Guidance", "syngo-appliction-software-vd20-evar-guidance-video", ""],
+[4, "Vùng tái tạo song song (Parallel Ranges)", "PDF", "", "Tái tạo vùng song song để lưu ít hình hơn", "parallel-ranges-in-syngo-application-software-vd20-job-aid", ""],
+[4, "VD20 syngo EVAR Guidance", "PDF", "28 phút", "Tài liệu quy trình syngo EVAR Guidance", "syngo-appliction-software-vd20-evar-guidance-job-aid", ""],
+[4, "VD20 syngo EVAR Guidance Gợi ý và lời khuyên", "PDF", "16 phút", "Mẹo khi dùng syngo EVAR Guidance", "syngo-application-software-vd20-syngo-evar-guidance-hints-and-tips-job-aid", ""],
+[5, "Hướng dẫn syngo Aortic Valve VD20", "PDF", "", "Sử dụng syngo Aortic Valve", "syngo-application-software-vd20-aortic-valve-guidance-vn", ""],
+[5, "Hướng dẫn syngo Congenital Heart Disease VD20", "PDF", "", "Sử dụng syngo Congenital Heart Disease", "syngo-application-software-vd20-congenital-heart-disease-guidance-vn", ""],
+[5, "Hướng dẫn syngo CTO VD20", "PDF", "", "Sử dụng syngo CTO", "syngo-application-software-vd20-cto-guidance-vn", ""],
+[5, "Hướng dẫn syngo Electrophysiology (Điện sinh lý) VD20", "PDF", "", "Sử dụng syngo Electrophysiology", "syngo-application-software-vd20-electrophysiology-guidance-vn", ""]
+];
+const B='https://academy.siemens-healthineers.com/vi-vn/';
+const $=i=>document.getElementById(i),KEY='artis-lotrinh-v1';
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const L=D.map((d,i)=>({n:i+1,s:d[0],t:d[1],k:d[2],d:d[3],c:d[4],id:d[5],m:d[6],x:plain([i+1,d[1],d[2],d[4],S[d[0]]].join(' '))}));
+// st[id]: 1 = đã mở, 2 = đã học
+let st={},f='all',q='',ask=null;
+try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
+// Link riêng từng nơi: ?bv=ma. Mã được nhớ cho lần vào sau. ?bv=lin là máy của Lin, không tính vào số liệu.
+const code=(new URLSearchParams(location.search).get('bv')||'').toLowerCase();
+if(/^[a-z0-9-]{1,20}$/.test(code))store('artis-bv',code);
+const bv=store('artis-bv')||(/^[a-z0-9-]{1,20}$/.test(code)?code:'')||'khong-ma',mine=bv==='lin';
+let gtag=()=>{};
+if(GA&&!mine){
+  window.dataLayer=window.dataLayer||[];gtag=function(){dataLayer.push(arguments)};
+  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA;document.head.append(s);
+  gtag('js',new Date());
+  gtag('config',GA,{campaign_source:bv,campaign_medium:'link-rieng',allow_google_signals:false,allow_ad_personalization_signals:false});
+}
+// Mỗi lần mở bài hoặc học xong được ghi như một "trang" riêng, để xem ngay trong báo cáo Pages and screens.
+const track=(what,l)=>gtag('event','page_view',{page_title:`${what} ${String(l.n).padStart(2,'0')}: ${l.t}`.slice(0,280),page_location:`${location.origin}${location.pathname}${what==='Mở bài'?'mo':'xong'}/${l.id}`});
+// Số người đã vào học: mỗi trình duyệt tính một lần, khi mở bài đầu tiên.
+const crowd=async add=>{
+  if(add&&(mine||store('artis-dem')))return;
+  if(add)store('artis-dem','1');
+  try{
+    const r=await fetch(`https://abacus.jasoncameron.dev/${add?'hit':'get'}/${COUNTER}/nguoi-hoc`);
+    if(!r.ok)throw 0;
+    const n=Number((await r.json()).value);
+    if(n>=SHOW_FROM){$('crowd').innerHTML='Bạn không học một mình: <b></b> người đã vào học lộ trình này.';$('crowd').querySelector('b').textContent=n.toLocaleString('vi-VN');$('crowd').hidden=false}
+  }catch{if(add){try{localStorage.removeItem('artis-dem')}catch{}}}
+};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const F={all:['Tất cả',()=>1],todo:['Chưa học',l=>st[l.id]!==2],done:['Đã học',l=>st[l.id]===2],v:['Video',l=>l.k==='Video'],p:['PDF',l=>l.k==='PDF']};
+$('fs').innerHTML=Object.keys(F).map(k=>`<button data-f="${k}">${F[k][0]}</button>`).join('');
+// Nhánh mạch máu: [đường vẽ, độ dày, mốc tiến độ bắt đầu đầy]
+const V=[['M250 262C246 200 262 150 236 96S250 30 246 -4',15,0],['M243 122C200 118 176 92 150 40',9,0.53],['M249 170C200 176 170 160 120 176S70 214 40 208',8,0.35],['M241 80C280 78 300 50 336 44',9,0.68],['M250 190C284 184 300 206 336 200',8,0.27],['M178 82C150 84 130 74 92 84',5,0.75],['M150 169C130 150 110 142 84 140',4,0.67],['M290 66C304 84 316 92 336 96',5,0.82],['M122 176C110 200 104 222 92 250',4,0.7],['M160 58C140 44 126 30 112 6',4,0.85]];
+$('tree').innerHTML=['a','b'].map(c=>V.map(v=>`<path class="${c}" pathLength="1" d="${v[0]}" stroke-width="${v[1]}" data-o="${v[2]}"/>`).join('')).join('');
+
+const draw=()=>{
+  const done=L.filter(l=>st[l.id]===2).length,next=L.find(l=>st[l.id]!==2),w=plain(q).split(/\s+/).filter(Boolean);
+  const show=L.filter(l=>F[f][1](l)&&w.every(x=>l.x.includes(x)));
+  $('count').textContent=`Đã học ${done}/${L.length} bài`;
+  document.querySelectorAll('#tree .b').forEach(p=>{const o=+p.dataset.o,r=Math.max(0,(done/L.length-o)/(1-o));p.style.strokeDashoffset=1-r;p.style.opacity=r?1:0});
+  $('next').hidden=!next;
+  if(next){$('next').href=B+next.id;$('next').dataset.id=next.id;$('next').textContent=(done?'Học tiếp bài ':'Bắt đầu bài ')+next.n+': '+next.t}
+  document.querySelectorAll('#fs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+  $('list').innerHTML=S.map((s,i)=>{
+    const a=show.filter(l=>l.s===i);if(!a.length)return'';
+    const all=L.filter(l=>l.s===i);
+    return `<section><h2>${esc(s)}<span>${all.filter(l=>st[l.id]===2).length}/${all.length} bài đã học</span></h2><ol>`+a.map(l=>{
+      const z=st[l.id],now=l===next;
+      return `<li class="${z===2?'done':z?'seen':''}${now?' now':''}"><button class="t" data-t="${l.id}" aria-pressed="${z===2}" aria-label="Đánh dấu đã học bài ${l.n}: ${esc(l.t)}" title="${z===2?'Bỏ đánh dấu':'Đánh dấu đã học'}"><i>${z===2?'✓':l.n}</i></button>`+
+      `<a href="${B+l.id}" data-id="${l.id}" target="_blank" rel="noopener"><span><strong>${z===2?l.n+'. ':''}${esc(l.t)}</strong><small>${now?'<em>Học bài này tiếp theo.</em> ':z===1?'<em>Đã mở, chưa xong.</em> ':''}${esc(l.c)}${l.m?'. '+esc(l.m):''}</small></span><span class="k"><b>${l.k}</b>${l.d}</span></a></li>`}).join('')+'</ol></section>'}).join('');
+  $('none').hidden=show.length>0;
+};
+const mark=(id,v)=>{if(v===2&&st[id]!==2)track('Học xong bài',L.find(l=>l.id===id));if(v)st[id]=v;else delete st[id];save();draw()};
+const close=()=>{$('ask').hidden=true;ask=null};
+const opened=id=>{track('Mở bài',L.find(l=>l.id===id));crowd(true);if(st[id]===2)return;ask=id;const l=L.find(l=>l.id===id);$('ask').firstChild.textContent=`Bạn đã học xong bài ${l.n} chưa?`;$('ask').hidden=false;setTimeout(()=>mark(id,1),0)};
+const resetUI=c=>{$('reset').innerHTML=c?'<button data-r="yes">Xóa hết phần đã học</button><button data-r="no">Giữ lại</button>':'<button data-r="ask">Học lại từ đầu</button>'};
+
+$('list').addEventListener('click',e=>{
+  const t=e.target.closest('.t'),a=e.target.closest('a');
+  if(t){const id=t.dataset.t;mark(id,st[id]===2?0:2);if(ask===id)close();document.querySelector(`[data-t="${id}"]`)?.focus({preventScroll:true})}
+  else if(a)opened(a.dataset.id)});
+$('next').addEventListener('click',()=>opened($('next').dataset.id));
+$('yes').addEventListener('click',()=>{const id=ask;close();mark(id,2)});
+$('no').addEventListener('click',close);
+$('q').addEventListener('input',()=>{q=$('q').value;draw()});
+$('fs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw()}});
+$('clear').addEventListener('click',()=>{f='all';q=$('q').value='';draw()});
+$('reset').addEventListener('click',e=>{const r=e.target.dataset.r;if(!r)return;if(r==='yes'){st={};save();close();draw()}resetUI(r==='ask')});
+addEventListener('storage',e=>{if(e.key===KEY){try{st=JSON.parse(e.newValue)||{}}catch{}draw()}});
+const start=d=>{if(d?.q)q=$('q').value=d.q;if(F[d?.f])f=d.f;resetUI();draw()};
+start();crowd(false);
+}
+</script>
+</body>
+</html>
