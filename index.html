@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lộ trình học Artis Q / Artis zee</title>
-<meta name="description" content="50 bài học video và PDF tiếng Việt cho máy chụp mạch Artis Q và Artis zee, xếp theo thứ tự nên học.">
-<meta property="og:title" content="Lộ trình học Artis Q / Artis zee">
-<meta property="og:description" content="50 bài học tiếng Việt, xếp theo thứ tự nên học. Bấm là xem.">
+<title>Hướng dẫn sử dụng Artis Q / Artis zee</title>
+<meta name="description" content="Các bài hướng dẫn video và PDF cho máy chụp mạch Artis Q và Artis zee, xếp theo thứ tự nên đọc.">
+<meta property="og:title" content="Hướng dẫn sử dụng Artis Q / Artis zee">
+<meta property="og:description" content="Các bài hướng dẫn xếp theo thứ tự nên đọc. Bấm là xem.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a3182b'/%3E%3Cpath d='M16 28V14M16 20L8 12M16 16l8-9' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
@@ -25,36 +25,59 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 <body>
 <style>
 header{background:var(--band);color:#fff;overflow:hidden}
-header .w{position:relative;padding-block:28px 26px}
+header .w{position:relative;padding-block:18px}
 header :focus-visible{outline-color:#fff}
-h1{margin:0 0 6px;font-size:clamp(30px,6vw,46px);line-height:1.08;font-weight:700;max-width:13em;text-wrap:balance}
+h1{position:relative;margin:0 0 6px;font-size:min(37px,4.7vw);line-height:1.2;font-weight:700;white-space:nowrap}
 header p{margin:0}
-#tree{position:absolute;right:-10px;top:0;height:100%;width:330px;fill:none;stroke-linecap:round}
+#tree{position:absolute;right:-60px;top:0;height:100%;width:260px;fill:none;stroke-linecap:round}
 #tree .a{stroke:#ffffff2e}#tree .b{stroke:#fff;stroke-dasharray:1;transition:stroke-dashoffset .6s}
-.go{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:20px;position:relative}
-#next{background:#fff;color:#8a1022;font-weight:600;text-decoration:none;border-radius:8px;padding:12px 18px;max-width:520px}
+.go{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:10px;position:relative}
+#next{background:#fff;color:#8a1022;font-weight:600;text-decoration:none;border-radius:8px;padding:12px 18px;max-width:min(520px,100%);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #count{font-weight:600}
-#crowd{margin-top:14px;position:relative}#crowd b{font-weight:700}
-@media(max-width:760px){#tree{opacity:.45;width:230px;right:-70px}}
+.meta{white-space:nowrap}#crowd::before{content:"·";margin:0 8px}#crowd b{font-weight:700}
+@media(max-width:900px){#tree{opacity:.3;right:-90px}}
+@media(max-width:600px){header .w{padding-block:14px}#next{width:100%;padding:11px 14px;font-size:15px}.meta{font-size:clamp(13px,3.9vw,15px)}#crowd::before{margin:0 5px}}
 </style>
 <header><div class="w">
 <svg id="tree" viewBox="0 0 330 260" preserveAspectRatio="xMaxYMid meet" aria-hidden="true"></svg>
-<h1>Lộ trình học Artis&nbsp;Q / Artis&nbsp;zee</h1>
-<p>Học lần lượt từ trên xuống. Bấm tên bài để mở, học xong thì bấm vòng tròn.</p>
-<div class="go"><a id="next" target="_blank" rel="noopener" href="#"></a><span id="count" role="status"></span></div>
-<p id="crowd" hidden></p>
+<h1>Hướng dẫn sử dụng Artis&nbsp;Q / Artis&nbsp;zee</h1>
+<div class="go"><a id="next" target="_blank" rel="noopener" href="#"></a><p class="meta"><span id="count" role="status"></span><span id="crowd" hidden></span></p></div>
 </div></header>
+
+<style>
+.rate{background:#ffc72c;color:#231516}
+.rate .w{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:12px}
+.rate h2{margin:0;font-size:19px;display:block;white-space:nowrap}
+.rate ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.rate li{display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:8px;color:#fff;font-size:15px;line-height:1.25;background:#0b6b3a}
+.rate li::before{display:none}.rate li b{font-size:19px;white-space:nowrap}
+.rate li:nth-child(2){background:#1f4e8c}.rate li:nth-child(3){background:#a3182b}
+.rb{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:#231516;color:#fff;font-weight:600;font-size:17px;text-decoration:none}
+.rb:hover{background:#000}.rb svg{width:22px;height:22px;fill:#ffc72c}.rate :focus-visible,#fab:focus-visible{outline-color:#231516}
+#fab{position:fixed;z-index:3;right:16px;bottom:16px;width:52px;height:52px;border:0;border-radius:50%;background:#ffc72c;color:#231516;display:grid;place-items:center;box-shadow:0 3px 14px #0006}#fab svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rate .w{gap:10px 12px}.rate li{padding:8px 9px;gap:6px;font-size:14px;white-space:nowrap}.rate li b{font-size:17px}.rate .rb{padding:0 14px;font-size:15px;min-height:44px;white-space:nowrap}
+@media(max-width:959px){.rate ul{order:3;width:100%}.rate li{flex:1 1 auto;justify-content:center}}
+@media(max-width:600px){.rate .w{gap:8px}.rate h2{font-size:clamp(15px,4.5vw,17px);flex:1}.rate .rb{padding:0 10px;font-size:14px;gap:5px}.rate .rb svg{width:17px;height:17px}.rate ul{gap:5px}.rate li{flex-direction:column;gap:0;padding:5px 4px;text-align:center;font-size:clamp(12px,3.5vw,14px)}}
+</style>
+<section class="rate" id="rate" aria-label="Đánh giá đợt hướng dẫn"><div class="w">
+<h2>Đánh giá đợt hướng dẫn</h2>
+<ul><li><b>9–10</b>Thông tin hữu ích</li><li><b>8</b>Bình thường</li><li><b>Dưới 8</b>Chưa hài lòng</li></ul>
+<a class="rb" data-rate="Dải đầu trang" target="_blank" rel="noopener" href="https://survey2.medallia.eu/?App-Training&amp;country=VN&amp;training_id=vn_VN_IVV_102_APP"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg>Gửi đánh giá</a>
+</div></section>
 
 <style>
 .help{border-bottom:1px solid var(--line)}
 .help .w{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:6px}
 .help a{color:var(--ink);padding:10px 0;text-decoration-color:var(--red);text-underline-offset:4px}
 .help b{color:var(--red)}
+.help a{display:inline-flex;align-items:center}.help svg{display:none;width:18px;height:18px;flex:none;fill:none;stroke:var(--red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.help .c{display:none}
+@media(max-width:820px){.help .w{flex-wrap:nowrap;gap:6px;padding-block:8px}.help a{flex:1 1 auto;justify-content:center;gap:5px;min-height:44px;padding:0 6px;border:1.5px solid var(--line);border-radius:8px;font-size:clamp(12.5px,3.7vw,14px);font-weight:600;text-decoration:none;white-space:nowrap}.help svg{display:block}.help .l{display:none}.help .c{display:inline}}
+@media(max-width:350px){.help svg,.rate .rb svg{display:none}.rate h2{font-size:14.5px!important}#fs button{padding:0 5px!important;font-size:14px!important}}
 </style>
 <nav class="help" aria-label="Hỗ trợ"><div class="w">
-<a href="tel:1800400354">Hotline Siemens: <b>1800400354</b></a>
-<a href="https://zalo.me/4419113171765584415" target="_blank" rel="noopener">Chat Zalo với CSKH Siemens</a>
-<a href="https://academy.siemens-healthineers.com/vi-vn/medical-imaging-therapy" target="_blank" rel="noopener">Xem các bài học khác</a>
+<a id="hot" href="tel:1800400354" title="Bấm để chép số" aria-label="Hotline Siemens 1800400354"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.8a11 11 0 0 0 5.700 5.700L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><span class="l">Hotline Siemens:&nbsp;</span><b id="so" role="status">1800400354</b></a>
+<a href="https://zalo.me/4419113171765584415" target="_blank" rel="noopener" aria-label="Chat Zalo với CSKH Siemens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg><span class="l">Chat&nbsp;</span>Zalo<span class="l">&nbsp;với</span>&nbsp;CSKH<span class="l">&nbsp;Siemens</span></a>
+<a href="https://academy.siemens-healthineers.com/vi-vn/medical-imaging-therapy" target="_blank" rel="noopener" aria-label="Xem các bài hướng dẫn khác"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 9h6M9 13h6"/></svg><span class="l">Xem các&nbsp;</span><span class="c">Bài khác</span><span class="l">bài hướng dẫn khác</span></a>
 </div></nav>
 
 <style>
@@ -62,14 +85,14 @@ header p{margin:0}
 .find .w{padding-block:10px;display:flex;flex-wrap:wrap;gap:8px 12px}
 #q{flex:1 1 260px;height:46px;border:2px solid var(--line);border-radius:8px;background:var(--bg);padding:0 14px}
 #q:focus{border-color:var(--red);outline:0}
-#fs{display:flex;gap:4px;overflow-x:auto;padding:2px}
+#fs{display:flex;flex-wrap:wrap;gap:4px;padding:2px}
 #fs button{flex:none;height:44px;padding:0 12px;border:0;border-radius:8px;background:none}
 #fs [aria-pressed=true]{background:var(--red);color:var(--on);font-weight:600}
-@media(max-width:480px){#fs{width:100%;justify-content:space-between;gap:0}#fs button{padding:0 7px;font-size:15px}}
+@media(max-width:480px){#fs{width:100%;gap:0 2px}#fs button{padding:0 7px;font-size:15px}}
 </style>
 <div class="find"><div class="w">
-<input id="q" type="search" placeholder="Tìm bài học, ví dụ: DSA, chụp 3D, VD12" aria-label="Tìm bài học" autocomplete="off">
-<div id="fs" role="group" aria-label="Lọc bài học"></div>
+<input id="q" type="search" placeholder="Tìm bài, ví dụ: DSA, chụp 3D, VD12" aria-label="Tìm bài hướng dẫn" autocomplete="off">
+<div id="fs" role="group" aria-label="Lọc bài hướng dẫn"></div>
 </div></div>
 
 <style>
@@ -94,9 +117,10 @@ small{font-size:14px;color:var(--soft);display:block}
 .k{text-align:right;font-size:14px;color:var(--soft);white-space:nowrap}
 .k b{display:block;color:var(--ink);font-weight:600}
 em{font-style:normal;font-weight:600;color:var(--red)}
+mark{display:inline-block;background:none;color:var(--red);border:1.5px solid var(--red);border-radius:5px;font-size:13px;font-weight:600;line-height:1.3;padding:0 6px;white-space:nowrap}
 .done strong{font-weight:500;color:var(--soft)}
 #none{padding:36px 0}
-#none button,#reset button{min-height:44px;border:2px solid var(--line);background:none;border-radius:8px;padding:0 16px}
+#none button{min-height:44px;border:2px solid var(--line);background:none;border-radius:8px;padding:0 16px}
 </style>
 <main class="w">
 <div id="list"></div>
@@ -105,29 +129,30 @@ em{font-style:normal;font-weight:600;color:var(--red)}
 
 <style>
 footer{background:var(--band);color:#fff;font-size:15px}
-footer .w{padding-block:24px 96px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer .w{padding-block:20px 28px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
 footer p{margin:0;max-width:60ch}
-#reset button{border-color:#ffffff80;margin:4px 6px 4px 0}
-#ask{position:fixed;z-index:3;left:50%;translate:-50% 0;bottom:14px;width:min(560px,calc(100% - 24px));background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px 12px 18px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;box-shadow:0 8px 28px #0005}
-#ask p{margin:0;flex:1 1 220px}
-#ask button{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:none}
+.bar{position:fixed;z-index:3;left:50%;translate:-50% 0;bottom:14px;width:min(560px,calc(100% - 24px));background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px 12px 18px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;box-shadow:0 8px 28px #0005}
+.bar p{margin:0;flex:1 1 220px}
+.bar button{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:none}
+#askRate{background:#ffc72c;color:#231516}
 #yes{background:var(--bg)!important;color:var(--ink);font-weight:600}
 </style>
 <footer><div class="w">
-<p>Bài học nằm trên Siemens Healthineers Academy, trang này chỉ sắp xếp thứ tự và dẫn link. Phần đã học được lưu trên trình duyệt của máy bạn đang dùng, đổi máy sẽ không thấy. Trang đếm lượt truy cập và lượt mở bài, có dùng Google Analytics, không hỏi tên người học.</p>
-<div id="reset"></div>
+<p>Các bài hướng dẫn nằm trên Siemens Healthineers Academy, trang này chỉ sắp xếp thứ tự và dẫn link. Phần đã đọc được lưu trên trình duyệt của máy Anh/Chị đang dùng, đổi máy sẽ không thấy.</p>
 </div></footer>
-<div id="ask" role="status" hidden><p></p><div><button id="no">Chưa xong</button><button id="yes">Đã học xong</button></div></div>
+<button id="fab" aria-label="Lên đầu trang" title="Lên đầu trang" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+<div id="askRate" class="bar" role="status" hidden><p>Mời Anh/Chị dành chút thời gian đánh giá đợt hướng dẫn.</p><div><button id="later">Để sau</button><a class="rb" data-rate="Lời nhắc" target="_blank" rel="noopener" href="https://survey2.medallia.eu/?App-Training&amp;country=VN&amp;training_id=vn_VN_IVV_102_APP"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg>Đánh giá</a></div></div>
+<div id="ask" class="bar" role="status" hidden><p></p><div><button id="no">Chưa xong</button><button id="yes">Đã đọc xong</button></div></div>
 
 <script>
 {
 // ===== CÀI ĐẶT =====
 const GA='G-05HR5V2SW7';                      // Mã Google Analytics, dạng G-XXXXXXXXXX. Để trống là chưa theo dõi.
 const COUNTER='hoc-chup-mach-artis'; // Tên bộ đếm người học
-const BANG='https://docs.google.com/spreadsheets/d/e/2PACX-1vRe3huy9v0d4JWNppduhsHW2e6SAjbMvQxBizWnfx7CjwJMUgVL45ppbNUe28fVaVBajcmuI2fRco8Z/pub?gid=1005627542&single=true&output=csv';                      // Link CSV của Google Sheet: nơi nào thấy bài nào. Để trống là ai cũng thấy đủ bài.
+const BANG='https://docs.google.com/spreadsheets/d/e/2PACX-1vRe3huy9v0d4JWNppduhsHW2e6SAjbMvQxBizWnfx7CjwJMUgVL45ppbNUe28fVaVBajcmuI2fRco8Z/pub?gid=1005627542&single=true&output=csv';                      // Link CSV của Google Sheet: danh sách bài, thứ tự, và nơi nào thấy bài nào. Để trống thì dùng danh sách dự phòng bên dưới.
 const SHOW_FROM=5;                  // Có từ bao nhiêu người thì mới hiện số lên trang
 // ===================
-// Mỗi dòng: [chặng, tên bài, định dạng, thời lượng, nội dung, link, ghi chú]. Đổi thứ tự dòng là đổi thứ tự học.
+// Danh sách dự phòng, chỉ dùng khi không đọc được Google Sheet. Muốn sửa bài thì sửa trong Sheet.
 const S=["Tổng quan hệ thống", "Quy trình thường quy", "Quy trình thường quy (VD11)", "Quy trình thường quy (tiếp theo)", "Can thiệp ngực bụng và mạch máu não (VD20)", "Can thiệp tim mạch (VD20)"];
 const D=[
 [0, "PEPconnect - Tìm bài hướng dẫn đúng với phiên bản của phần mềm", "PDF", "", "Cách chọn bài học khớp phiên bản phần mềm của máy", "at-pepconnect-job-aid-find-the-right-training-for-my-software-version-job-aid", ""],
@@ -185,17 +210,28 @@ const B='https://academy.siemens-healthineers.com/vi-vn/';
 const $=i=>document.getElementById(i),KEY='artis-lotrinh-v1';
 const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
-const ALL=D.map((d,i)=>({n:i+1,o:i+1,s:d[0],t:d[1],k:d[2],d:d[3],c:d[4],id:d[5],m:d[6],x:plain([i+1,d[1],d[2],d[4],S[d[0]]].join(' '))}));
-let L=ALL;
+// Mã bài lấy từ link, nên đổi thứ tự không làm mất phần đã học.
+const idOf=u=>{const m=u.match(/^https:\/\/academy\.siemens-healthineers\.com\/(.+?)\/?$/i);return m?m[1].replace(/^vi-vn\//i,''):u.replace(/^https:\/\//i,'')};
+let L=[],G=[];
+const setList=rows=>{
+  const seen={},ids=new Set();let last=null;L=[];G=[];
+  rows.forEach(r=>{
+    const id=idOf(r.u);if(ids.has(id))return;ids.add(id);
+    if(r.g!==last){last=r.g;seen[last]=(seen[last]||0)+1;G.push(last+(seen[last]>1?' (tiếp theo)':''))}
+    const n=L.length+1;
+    L.push({...r,id,n,s:G.length-1,x:plain([n,r.t,r.k,r.c,r.g,r.en?'tieng anh english':''].join(' '))});
+  });
+};
+setList(D.map((d,i)=>({o:i+1,g:S[d[0]],t:d[1],k:d[2],d:d[3],c:d[4]+(d[6]?'. '+d[6]:''),u:B+d[5],en:false})));
 // st[id]: 1 = đã mở, 2 = đã học
 let st={},f='all',q='',ask=null;
 try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
 // Xem thử như một nơi mà không tính số liệu: ?xem=bv01
-// Link không có đuôi dùng bv01 (công khai). Link riêng từng nơi: ?bv=ma. Mã được nhớ cho lần vào sau. ?bv=lin là máy của Lin, không tính vào số liệu.
+// Link không có đuôi có mã là "chung", thấy đủ bài. Muốn giới hạn thì thêm cột "chung" trong Sheet. Link riêng từng nơi: ?bv=ma. Mã được nhớ cho lần vào sau. ?bv=lin là máy của Lin, không tính vào số liệu.
 const code=(new URLSearchParams(location.search).get('bv')||'').toLowerCase();
 if(/^[a-z0-9-]{1,20}$/.test(code))store('artis-bv',code);
-const bv=store('artis-bv')||(/^[a-z0-9-]{1,20}$/.test(code)?code:'')||'bv01',see=(new URLSearchParams(location.search).get('xem')||'').toLowerCase(),mine=bv==='lin'||!!see;
+const bv=store('artis-bv')||(/^[a-z0-9-]{1,20}$/.test(code)?code:'')||'chung',see=(new URLSearchParams(location.search).get('xem')||'').toLowerCase(),mine=bv==='lin'||!!see;
 // Mã nơi học nằm ở đầu tên trang và trong utm_source, nên báo cáo thấy ngay nơi nào mở bài nào.
 const where=p=>`${location.origin}${location.pathname}${bv}/${p}?utm_source=${bv}&utm_medium=link-rieng`;
 let gtag=()=>{};
@@ -206,7 +242,7 @@ if(GA&&!mine){
   gtag('config',GA,{page_title:`${bv} | Vào trang`,page_location:where('vao'),allow_google_signals:false,allow_ad_personalization_signals:false});
 }
 // Mỗi lần mở bài hoặc học xong được ghi như một "trang" riêng, để xem ngay trong báo cáo Pages and screens.
-const track=(what,l)=>gtag('event','page_view',{page_title:`${bv} | ${what} ${String(l.o).padStart(2,'0')}: ${l.t}`.slice(0,280),page_location:where((what==='Mở bài'?'mo/':'xong/')+l.id)});
+const track=(what,l)=>gtag('event','page_view',{page_title:`${bv} | ${what} ${String(l.o).padStart(2,'0')}: ${l.t}`.slice(0,280),page_location:where((what==='Mở bài'?'mo/':'xong/')+encodeURI(l.id))});
 // Số người đã vào học: mỗi trình duyệt tính một lần, khi mở bài đầu tiên.
 const crowd=async add=>{
   if(add&&(mine||store('artis-dem')))return;
@@ -215,11 +251,11 @@ const crowd=async add=>{
     const r=await fetch(`https://abacus.jasoncameron.dev/${add?'hit':'get'}/${COUNTER}/nguoi-hoc`);
     if(!r.ok)throw 0;
     const n=Number((await r.json()).value);
-    if(n>=SHOW_FROM){$('crowd').innerHTML='Bạn không học một mình: <b></b> người đã vào học lộ trình này.';$('crowd').querySelector('b').textContent=n.toLocaleString('vi-VN');$('crowd').hidden=false}
+    if(n>=SHOW_FROM){$('crowd').innerHTML='<b></b> đồng nghiệp cùng xem';$('crowd').querySelector('b').textContent=n.toLocaleString('vi-VN');$('crowd').hidden=false}
   }catch{if(add){try{localStorage.removeItem('artis-dem')}catch{}}}
 };
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
-const F={all:['Tất cả',()=>1],todo:['Chưa học',l=>st[l.id]!==2],done:['Đã học',l=>st[l.id]===2],v:['Video',l=>l.k==='Video'],p:['PDF',l=>l.k==='PDF']};
+const F={all:['Tất cả',()=>1],todo:['Chưa đọc',l=>st[l.id]!==2],done:['Đã đọc',l=>st[l.id]===2],v:['Video',l=>l.k==='Video'],p:['PDF',l=>l.k==='PDF'],vi:['Tiếng Việt',l=>!l.en],en:['Tiếng Anh',l=>l.en]};
 $('fs').innerHTML=Object.keys(F).map(k=>`<button data-f="${k}">${F[k][0]}</button>`).join('');
 // Nhánh mạch máu: [đường vẽ, độ dày, mốc tiến độ bắt đầu đầy]
 const V=[['M250 262C246 200 262 150 236 96S250 30 246 -4',15,0],['M243 122C200 118 176 92 150 40',9,0.53],['M249 170C200 176 170 160 120 176S70 214 40 208',8,0.35],['M241 80C280 78 300 50 336 44',9,0.68],['M250 190C284 184 300 206 336 200',8,0.27],['M178 82C150 84 130 74 92 84',5,0.75],['M150 169C130 150 110 142 84 140',4,0.67],['M290 66C304 84 316 92 336 96',5,0.82],['M122 176C110 200 104 222 92 250',4,0.7],['M160 58C140 44 126 30 112 6',4,0.85]];
@@ -228,52 +264,81 @@ $('tree').innerHTML=['a','b'].map(c=>V.map(v=>`<path class="${c}" pathLength="1"
 const draw=()=>{
   const done=L.filter(l=>st[l.id]===2).length,next=L.find(l=>st[l.id]!==2),w=plain(q).split(/\s+/).filter(Boolean);
   const show=L.filter(l=>F[f][1](l)&&w.every(x=>l.x.includes(x)));
-  $('count').textContent=`Đã học ${done}/${L.length} bài`;
+  $('count').textContent=`Đã đọc ${done}/${L.length} bài`;
   document.querySelectorAll('#tree .b').forEach(p=>{const o=+p.dataset.o,r=Math.max(0,(done/L.length-o)/(1-o));p.style.strokeDashoffset=1-r;p.style.opacity=r?1:0});
   $('next').hidden=!next;
-  if(next){$('next').href=B+next.id;$('next').dataset.id=next.id;$('next').textContent=(done?'Học tiếp bài ':'Bắt đầu bài ')+next.n+': '+next.t}
-  document.querySelectorAll('#fs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
-  $('list').innerHTML=S.map((s,i)=>{
+  if(next){$('next').href=next.u;$('next').dataset.id=next.id;$('next').textContent=(done?'Đọc tiếp bài ':'Bắt đầu bài ')+next.n+': '+next.t}
+  document.querySelectorAll('#fs button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.f===f);b.hidden=/^(vi|en)$/.test(b.dataset.f)&&!L.some(l=>l.en)});
+  $('list').innerHTML=G.map((s,i)=>{
     const a=show.filter(l=>l.s===i);if(!a.length)return'';
     const all=L.filter(l=>l.s===i);
-    return `<section><h2>${esc(s)}<span>${all.filter(l=>st[l.id]===2).length}/${all.length} bài đã học</span></h2><ol>`+a.map(l=>{
+    return `<section><h2>${esc(s)}<span>${all.filter(l=>st[l.id]===2).length}/${all.length} bài đã đọc</span></h2><ol>`+a.map(l=>{
       const z=st[l.id],now=l===next;
-      return `<li class="${z===2?'done':z?'seen':''}${now?' now':''}"><button class="t" data-t="${l.id}" aria-pressed="${z===2}" aria-label="Đánh dấu đã học bài ${l.n}: ${esc(l.t)}" title="${z===2?'Bỏ đánh dấu':'Đánh dấu đã học'}"><i>${z===2?'✓':l.n}</i></button>`+
-      `<a href="${B+l.id}" data-id="${l.id}" target="_blank" rel="noopener"><span><strong>${z===2?l.n+'. ':''}${esc(l.t)}</strong><small>${now?'<em>Học bài này tiếp theo.</em> ':z===1?'<em>Đã mở, chưa xong.</em> ':''}${esc(l.c)}${l.m?'. '+esc(l.m):''}</small></span><span class="k"><b>${l.k}</b>${l.d}</span></a></li>`}).join('')+'</ol></section>'}).join('');
+      return `<li class="${z===2?'done':z?'seen':''}${now?' now':''}"><button class="t" data-t="${esc(l.id)}" aria-pressed="${z===2}" aria-label="Đánh dấu đã đọc bài ${l.n}: ${esc(l.t)}" title="${z===2?'Bỏ đánh dấu':'Đánh dấu đã đọc'}"><i>${z===2?'✓':l.n}</i></button>`+
+      `<a href="${esc(l.u)}" data-id="${esc(l.id)}" target="_blank" rel="noopener"><span><strong>${z===2?l.n+'. ':''}${esc(l.t)}${l.en?' <mark>Tiếng Anh</mark>':''}</strong><small>${now?'<em>Đọc bài này tiếp theo.</em> ':z===1?'<em>Đã mở, chưa xong.</em> ':''}${esc(l.c)}</small></span><span class="k"><b>${esc(l.k)}</b>${esc(l.d)}</span></a></li>`}).join('')+'</ol></section>'}).join('');
   $('none').hidden=show.length>0;
 };
-const mark=(id,v)=>{if(v===2&&st[id]!==2)track('Học xong bài',L.find(l=>l.id===id));if(v)st[id]=v;else delete st[id];save();draw()};
-const close=()=>{$('ask').hidden=true;ask=null};
-const opened=id=>{track('Mở bài',L.find(l=>l.id===id));crowd(true);if(st[id]===2)return;ask=id;const l=L.find(l=>l.id===id);$('ask').firstChild.textContent=`Bạn đã học xong bài ${l.n} chưa?`;$('ask').hidden=false;setTimeout(()=>mark(id,1),0)};
-const resetUI=c=>{$('reset').innerHTML=c?'<button data-r="yes">Xóa hết phần đã học</button><button data-r="no">Giữ lại</button>':'<button data-r="ask">Học lại từ đầu</button>'};
+const mark=(id,v)=>{if(v===2&&st[id]!==2)track('Đọc xong bài',L.find(l=>l.id===id));if(v)st[id]=v;else delete st[id];save();draw()};
+const close=()=>{$('ask').hidden=true;ask=null;fab()};
+const opened=id=>{track('Mở bài',L.find(l=>l.id===id));crowd(true);if(st[id]===2)return;ask=id;const l=L.find(l=>l.id===id);$('ask').firstChild.textContent=`Anh/Chị đã đọc xong bài ${l.n} chưa?`;$('askRate').hidden=true;$('ask').hidden=false;fab();setTimeout(()=>mark(id,1),0)};
+// Đánh giá buổi học: nút lên đầu trang hiện khi dải đầu trang đã trôi khỏi màn hình. Nhắc tối đa một lần mỗi ngày.
+let bandSeen=true;
+const today=()=>new Date().toLocaleDateString('sv');
+const fab=()=>{$('fab').hidden=bandSeen||!$('ask').hidden||!$('askRate').hidden};
+new IntersectionObserver(e=>{bandSeen=e[0].isIntersecting;fab()}).observe($('rate'));
+const remind=()=>{if(store('artis-nhac')!==today()&&L.filter(l=>st[l.id]===2).length>=3){store('artis-nhac',today());$('askRate').hidden=false}fab()};
+document.querySelectorAll('[data-rate]').forEach(a=>a.addEventListener('click',()=>{
+  store('artis-nhac',today());$('askRate').hidden=true;fab();
+  gtag('event','page_view',{page_title:`${bv} | Đánh giá đợt hướng dẫn (${a.dataset.rate})`,page_location:where('danh-gia')})}));
+$('fab').addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+$('later').addEventListener('click',()=>{$('askRate').hidden=true;fab()});
+// Hotline: bấm là chép số. Trên điện thoại thì vừa chép vừa mở màn hình gọi.
+let hotT;
+$('hot').addEventListener('click',async e=>{
+  if(!matchMedia('(pointer:coarse)').matches)e.preventDefault();
+  const so='1800400354';let ok=false;
+  try{await navigator.clipboard.writeText(so);ok=true}catch{
+    const t=document.createElement('textarea');t.value=so;t.style.cssText='position:fixed;opacity:0';document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch{}t.remove()}
+  $('so').textContent=ok?'✓ Đã chép':so;clearTimeout(hotT);hotT=setTimeout(()=>{$('so').textContent=so},2000);
+});
 
 $('list').addEventListener('click',e=>{
   const t=e.target.closest('.t'),a=e.target.closest('a');
-  if(t){const id=t.dataset.t;mark(id,st[id]===2?0:2);if(ask===id)close();document.querySelector(`[data-t="${id}"]`)?.focus({preventScroll:true})}
+  if(t){const id=t.dataset.t;mark(id,st[id]===2?0:2);if(ask===id)close();if(st[id]===2)remind();document.querySelector(`[data-t="${CSS.escape(id)}"]`)?.focus({preventScroll:true})}
   else if(a)opened(a.dataset.id)});
 $('next').addEventListener('click',()=>opened($('next').dataset.id));
-$('yes').addEventListener('click',()=>{const id=ask;close();mark(id,2)});
+$('yes').addEventListener('click',()=>{const id=ask;close();mark(id,2);remind()});
 $('no').addEventListener('click',close);
 $('q').addEventListener('input',()=>{q=$('q').value;draw()});
 $('fs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw()}});
 $('clear').addEventListener('click',()=>{f='all';q=$('q').value='';draw()});
-$('reset').addEventListener('click',e=>{const r=e.target.dataset.r;if(!r)return;if(r==='yes'){st={};save();close();draw()}resetUI(r==='ask')});
 addEventListener('storage',e=>{if(e.key===KEY){try{st=JSON.parse(e.newValue)||{}}catch{}draw()}});
-const start=d=>{if(d?.q)q=$('q').value=d.q;if(F[d?.f])f=d.f;resetUI();draw()};
+const start=d=>{if(d?.q)q=$('q').value=d.q;if(F[d?.f])f=d.f;draw()};
 // Đọc bảng bài theo nơi học. Không đọc được, hoặc không có cột của nơi đó, thì hiện đủ bài.
 const csv=t=>{const R=[[]];let v='',k=0;for(let i=0;i<t.length;i++){const c=t[i];if(k){if(c==='"'){if(t[i+1]==='"'){v+=c;i++}else k=0}else v+=c}else if(c==='"')k=1;else if(c===','){R.at(-1).push(v);v=''}else if(c==='\n'){R.at(-1).push(v.replace(/\r$/,''));v='';R.push([])}else v+=c}R.at(-1).push(v);return R};
-const only=ids=>{if(!ids?.length)return;const a=ALL.filter(l=>ids.includes(l.id));if(a.length){L=a;L.forEach((l,i)=>{l.n=i+1;l.x=plain([l.n,l.t,l.k,l.c,S[l.s]].join(' '))})}};
-const load=async()=>{
-  const me=see||bv;if(!BANG||me==='lin')return;
-  const K='artis-bai-'+me;let old=null;try{old=JSON.parse(store(K))}catch{}
-  const get=(async()=>{try{
-    const R=csv(await(await fetch(BANG)).text()),h=R[0].map(x=>x.trim().toLowerCase()),c=h.indexOf(me),m=h.findIndex(x=>x.startsWith('mã bài'));
-    if(m<0)return old;
-    const ids=c<0?[]:R.slice(1).filter(r=>(r[c]||'').trim()).map(r=>r[m].trim());
-    store(K,JSON.stringify(ids));return ids}catch{return old}})();
-  only(old||await Promise.race([get,new Promise(r=>setTimeout(r,4000))]));
+const read=(t,me)=>{
+  const R=csv(t),h=R[0].map(x=>x.trim().toLowerCase()),at=k=>h.findIndex(x=>x.startsWith(k));
+  const c={g:at('nhóm'),t:at('tên bài'),k:at('định dạng'),d:at('thời lượng'),c:at('nội dung'),u:at('link'),l:at('ngôn ngữ')};
+  if(c.t<0||c.u<0)return null;
+  const v=(r,k)=>c[k]<0?'':(r[c[k]]||'').trim(),on=x=>!!(x=(x||'').trim())&&!/^(false|0)$/i.test(x);
+  const all=R.slice(1).map((r,i)=>({r,o:i+1})).filter(({r})=>v(r,'t')&&/^https:\/\/\S+$/i.test(v(r,'u')));
+  // Nơi chưa có cột, hoặc cột chưa tích bài nào, thì thấy đủ bài.
+  let a=[];const i=h.indexOf(me);if(i>=0&&me!=='lin')a=all.filter(({r})=>on(r[i]));if(!a.length)a=all;
+  return a.length?a.map(({r,o})=>({o,g:v(r,'g')||'Bài khác',t:v(r,'t'),k:/pdf/i.test(v(r,'k'))?'PDF':'Video',d:v(r,'d'),c:v(r,'c'),u:v(r,'u'),en:/^(en|tiếng anh)/i.test(v(r,'l'))})):null;
 };
-load().finally(()=>{start();crowd(false)});
+const load=async()=>{
+  if(!BANG)return;
+  const me=see||bv,K='artis-ds-'+me;let old=null;try{old=JSON.parse(store(K))}catch{}
+  if(old)setList(old);
+  const get=(async()=>{try{
+    const n=read(await(await fetch(BANG)).text(),me);if(!n)return;
+    const j=JSON.stringify(n);if(j===JSON.stringify(old))return;
+    store(K,j);setList(n);if(started)draw();
+  }catch{}})();
+  if(!old)await Promise.race([get,new Promise(r=>setTimeout(r,4000))]);
+};
+let started=false;
+load().finally(()=>{started=true;start();crowd(false)});
 }
 </script>
 </body>
